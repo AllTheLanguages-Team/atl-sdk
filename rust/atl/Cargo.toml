@@ -1,0 +1,17 @@
+[package]
+name = "atl"
+version = "0.1.0"
+edition = "2021"
+description = "AllTheLanguages Rust SDK: write Scrap Mechanic mods in Rust, compiled to WebAssembly."
+publish = false
+
+[dependencies]
+atl-macros = { path = "../atl-macros" }
+
+[features]
+default = ["runtime"]
+# The global allocator and panic handler a `#![no_std]` mod needs. Turn it off
+# (default-features = false) to build a mod with `std`, which brings its own.
+runtime = []
+# Send typed messages as base64 ("@atl1:") instead of COBS ("@atl2:").
+wire-base64 = []

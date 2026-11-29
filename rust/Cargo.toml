@@ -1,0 +1,3 @@
+[workspace]
+members = ["atl", "atl-macros"]
+resolver = "2"
