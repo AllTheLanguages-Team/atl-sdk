@@ -1,0 +1,12 @@
+{
+	"5e08f36a-fef0-43e8-b4fb-c3f0179a7775": {
+		"title": "TinyGo Jumper",
+		"description": "Press it to throw whatever it's built on into the air. Doesn't do much on things fixed to the ground.",
+		"keywords": [ "allthelanguages", "go", "example" ]
+	},
+	"1fdf7de7-904c-44e7-8206-c7c3f0042139": {
+		"title": "TinyGo Lamp",
+		"description": "Press it to switch it on or off. Everyone sees who flipped it last.",
+		"keywords": [ "allthelanguages", "go", "example" ]
+	}
+}

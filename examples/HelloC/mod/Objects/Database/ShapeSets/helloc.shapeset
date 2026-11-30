@@ -1,0 +1,27 @@
+{
+	// atl-build points each .wasm reference at a generated Lua script for its class.
+	"partList": [
+		{
+			"uuid": "2c88c4a5-b7c1-48e7-b73f-9fbee9b3b1a9",
+			"color": "4a7ad9",
+			"physicsMaterial": "Electronics",
+			"ratings": { "density": 2, "durability": 3, "friction": 5, "buoyancy": 2 },
+			"renderable": "$GAME_DATA/Objects/Renderable/Interactive/obj_interactive_button.rend",
+			"hull": { "x": 1, "y": 1, "z": 1, "col": "$GAME_DATA/Objects/Collision/obj_interactive_button.obj" },
+			"rotationSet": "PropY",
+			"sticky": "-Y",
+			"scripted": { "filename": "$CONTENT_DATA/Scripts/hello.wasm", "classname": "Jumper" }
+		},
+		{
+			"uuid": "ed8c12ba-1b31-4ff7-91de-c902a1c55b9d",
+			"color": "00ff00",
+			"physicsMaterial": "Electronics",
+			"ratings": { "density": 2, "durability": 3, "friction": 5, "buoyancy": 2 },
+			"renderable": "$GAME_DATA/Objects/Renderable/Interactive/obj_interactive_button.rend",
+			"hull": { "x": 1, "y": 1, "z": 1, "col": "$GAME_DATA/Objects/Collision/obj_interactive_button.obj" },
+			"rotationSet": "PropY",
+			"sticky": "-Y",
+			"scripted": { "filename": "$CONTENT_DATA/Scripts/Adder.lua", "classname": "Adder" }
+		}
+	]
+}

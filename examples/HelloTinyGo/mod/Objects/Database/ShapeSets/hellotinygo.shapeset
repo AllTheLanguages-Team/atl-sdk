@@ -1,0 +1,27 @@
+{
+	// atl-build points each .wasm reference at a generated Lua script for its class.
+	"partList": [
+		{
+			"uuid": "5e08f36a-fef0-43e8-b4fb-c3f0179a7775",
+			"color": "4a7ad9",
+			"physicsMaterial": "Electronics",
+			"ratings": { "density": 2, "durability": 3, "friction": 5, "buoyancy": 2 },
+			"renderable": "$GAME_DATA/Objects/Renderable/Interactive/obj_interactive_button.rend",
+			"hull": { "x": 1, "y": 1, "z": 1, "col": "$GAME_DATA/Objects/Collision/obj_interactive_button.obj" },
+			"rotationSet": "PropY",
+			"sticky": "-Y",
+			"scripted": { "filename": "$CONTENT_DATA/Scripts/hellotinygo.wasm", "classname": "Jumper" }
+		},
+		{
+			"uuid": "1fdf7de7-904c-44e7-8206-c7c3f0042139",
+			"color": "555555",
+			"physicsMaterial": "Electronics",
+			"ratings": { "density": 2, "durability": 3, "friction": 5, "buoyancy": 2 },
+			"renderable": "$GAME_DATA/Objects/Renderable/Interactive/obj_interactive_button.rend",
+			"hull": { "x": 1, "y": 1, "z": 1, "col": "$GAME_DATA/Objects/Collision/obj_interactive_button.obj" },
+			"rotationSet": "PropY",
+			"sticky": "-Y",
+			"scripted": { "filename": "$CONTENT_DATA/Scripts/hellotinygo.wasm", "classname": "Lamp" }
+		}
+	]
+}

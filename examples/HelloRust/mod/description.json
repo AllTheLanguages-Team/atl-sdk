@@ -1,0 +1,9 @@
+{
+	"allow_add_mods" : true,
+	"custom_icons" : false,
+	"description" : "AllTheLanguages example written in Rust: a part that throws its creation into the air, and a lamp whose server and client halves talk through typed messages.",
+	"localId" : "cb9c30ed-3cd2-4a73-9031-e2dfb23b2b5e",
+	"name" : "Hello Rust (AllTheLanguages example)",
+	"type" : "Blocks and Parts",
+	"version" : 1
+}

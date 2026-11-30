@@ -1,0 +1,6 @@
+// Optional metadata for hello.wasm. Without it atl-build derives the id from
+// description.json; a fixed id is easier for Lua to look up.
+{
+	"id": "example.hello-c",
+	"language": "c"
+}

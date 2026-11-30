@@ -1,0 +1,12 @@
+{
+	"2c88c4a5-b7c1-48e7-b73f-9fbee9b3b1a9": {
+		"title": "C Jumper",
+		"description": "Press it to throw whatever it's built on into the air. Doesn't do much on things fixed to the ground.",
+		"keywords": [ "allthelanguages", "c", "example" ]
+	},
+	"ed8c12ba-1b31-4ff7-91de-c902a1c55b9d": {
+		"title": "C Adder",
+		"description": "A Lua part that asks the C module to add two numbers.",
+		"keywords": [ "allthelanguages", "c", "lua", "example" ]
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"525d6dd4-f0b6-4e55-a4c5-66e84812add3": {
+		"title": "Rust Jumper",
+		"description": "Press it to throw whatever it's built on into the air. Doesn't do much on things fixed to the ground.",
+		"keywords": [ "allthelanguages", "rust", "example" ]
+	},
+	"11a31bd5-e96e-4981-9149-338d5d11ca08": {
+		"title": "Rust Lamp",
+		"description": "Press it to switch it on or off. Everyone sees who flipped it last.",
+		"keywords": [ "allthelanguages", "rust", "example" ]
+	}
+}

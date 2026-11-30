@@ -1,0 +1,20 @@
+[package]
+name = "hello_rust"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+# Standalone, not part of an outer workspace.
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+atl = { path = "../../sdk/rust/atl" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

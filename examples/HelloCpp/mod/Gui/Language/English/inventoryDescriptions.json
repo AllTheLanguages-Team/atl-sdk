@@ -1,0 +1,12 @@
+{
+	"f9fe1c6a-b214-4718-8bbc-e2cefc148a9b": {
+		"title": "C++ Jumper",
+		"description": "Press it to throw whatever it's built on into the air. Doesn't do much on things fixed to the ground.",
+		"keywords": [ "allthelanguages", "c++", "example" ]
+	},
+	"d05910d3-f713-4beb-8c87-1d0477b78996": {
+		"title": "C++ Lamp",
+		"description": "Press it to switch it on or off. Everyone sees who flipped it last.",
+		"keywords": [ "allthelanguages", "c++", "example" ]
+	}
+}

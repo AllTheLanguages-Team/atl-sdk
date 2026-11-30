@@ -1,0 +1,9 @@
+{
+	"allow_add_mods" : true,
+	"custom_icons" : false,
+	"description" : "AllTheLanguages example written in C++: a part that throws its creation into the air, and a lamp whose server and client halves talk through typed messages.",
+	"localId" : "6a83f413-7fa6-4684-ba78-bf91b4f1c074",
+	"name" : "Hello C++ (AllTheLanguages example)",
+	"type" : "Blocks and Parts",
+	"version" : 1
+}

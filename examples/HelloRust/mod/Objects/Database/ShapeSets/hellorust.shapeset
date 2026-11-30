@@ -1,0 +1,27 @@
+{
+	// atl-build points each .wasm reference at a generated Lua script for its class.
+	"partList": [
+		{
+			"uuid": "525d6dd4-f0b6-4e55-a4c5-66e84812add3",
+			"color": "4a7ad9",
+			"physicsMaterial": "Electronics",
+			"ratings": { "density": 2, "durability": 3, "friction": 5, "buoyancy": 2 },
+			"renderable": "$GAME_DATA/Objects/Renderable/Interactive/obj_interactive_button.rend",
+			"hull": { "x": 1, "y": 1, "z": 1, "col": "$GAME_DATA/Objects/Collision/obj_interactive_button.obj" },
+			"rotationSet": "PropY",
+			"sticky": "-Y",
+			"scripted": { "filename": "$CONTENT_DATA/Scripts/hellorust.wasm", "classname": "Jumper" }
+		},
+		{
+			"uuid": "11a31bd5-e96e-4981-9149-338d5d11ca08",
+			"color": "555555",
+			"physicsMaterial": "Electronics",
+			"ratings": { "density": 2, "durability": 3, "friction": 5, "buoyancy": 2 },
+			"renderable": "$GAME_DATA/Objects/Renderable/Interactive/obj_interactive_button.rend",
+			"hull": { "x": 1, "y": 1, "z": 1, "col": "$GAME_DATA/Objects/Collision/obj_interactive_button.obj" },
+			"rotationSet": "PropY",
+			"sticky": "-Y",
+			"scripted": { "filename": "$CONTENT_DATA/Scripts/hellorust.wasm", "classname": "Lamp" }
+		}
+	]
+}
